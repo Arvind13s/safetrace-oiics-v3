@@ -1,0 +1,61 @@
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Model artifacts and checkpoints
+artifacts/
+checkpoints/
+models/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Archives and compressed files
+*.zip
+*.tar
+*.tgz
+*.gz
+
+# Evaluation outputs
+outputs/
+predictions/
+results/
+logs/
+*.log
+
+# Kaggle credentials
+.kaggle/
+kaggle.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
